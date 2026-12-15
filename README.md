@@ -1,1 +1,2 @@
-# practicing-rustc 🦀 \n\nLearning and practicing Rust programming from 0
+# practicing-rustc 🦀 
+Learning and practicing Rust programing from zero.
