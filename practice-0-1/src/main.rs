@@ -1,8 +1,8 @@
 use std::io;
 fn main() {
-    println!("Welcome to the guessing game!!!😍😍😍😍😍😍");
+    println!("Welcome to the guessing game!!!👏👏👏");
     loop {
-        println!("Please input your guess / aur type quit to exit game,Thanks.");
+        println!("Please input your guess / or type quit to exit game,Thanks.");
         let mut guess = String::new();
         io::stdin()
             .read_line(&mut guess)
